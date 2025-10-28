@@ -1,0 +1,51 @@
+id,code,name,description,parent_category_id,created_at
+1,CAT001,Software,Kategori untuk Computers,,2023-01-07 02:53:07
+2,CAT002,Storage,Kategori untuk Peripherals,,2023-01-22 04:49:51
+3,CAT003,Electronics,Kategori untuk Networking,,2023-01-23 04:01:44
+4,CAT004,Software,Kategori untuk Storage,,2023-01-16 15:36:32
+5,CAT005,Services,Kategori untuk Audio,,2023-01-24 23:18:23
+6,CAT006,Audio,Kategori untuk Video,,2023-01-05 12:26:48
+7,CAT007,Computers,Kategori untuk Gaming,,2023-01-02 06:42:30
+8,CAT008,Power Supply,Kategori untuk Office Equipment,,2023-01-30 08:26:20
+9,CAT009,Photography,Kategori untuk Accessories,,2023-01-04 04:42:29
+10,CAT010,Peripherals,Kategori untuk Cables & Connectors,,2023-01-03 00:11:23
+11,CAT011,Networking,Kategori untuk Power Supply,,2023-01-12 18:11:03
+12,CAT012,Audio,Kategori untuk Cooling Systems,,2023-01-29 09:13:30
+13,CAT013,Computers,Kategori untuk Cases & Covers,,2023-01-26 08:13:58
+14,CAT014,Video,Kategori untuk Smart Home,,2023-01-03 13:06:34
+15,CAT015,Storage,Kategori untuk Wearables,,2023-01-12 04:59:14
+16,CAT016,Sub-Computers 16,Sub-kategori untuk produk spesifik,14,2023-02-14 22:13:41
+17,CAT017,Sub-Peripherals 17,Sub-kategori untuk produk spesifik,2,2023-02-02 20:55:02
+18,CAT018,Sub-Smart Home 18,Sub-kategori untuk produk spesifik,15,2023-01-07 21:37:48
+19,CAT019,Sub-Photography 19,Sub-kategori untuk produk spesifik,6,2023-01-13 11:58:53
+20,CAT020,Sub-Cables & Connectors 20,Sub-kategori untuk produk spesifik,5,2023-01-02 10:26:58
+21,CAT021,Sub-Video 21,Sub-kategori untuk produk spesifik,11,2023-01-31 12:14:29
+22,CAT022,Sub-Storage 22,Sub-kategori untuk produk spesifik,4,2023-03-01 22:18:49
+23,CAT023,Sub-Software 23,Sub-kategori untuk produk spesifik,15,2023-02-16 12:33:45
+24,CAT024,Sub-Storage 24,Sub-kategori untuk produk spesifik,1,2023-01-09 16:39:19
+25,CAT025,Sub-Cases & Covers 25,Sub-kategori untuk produk spesifik,2,2023-01-18 19:30:45
+26,CAT026,Sub-Peripherals 26,Sub-kategori untuk produk spesifik,10,2023-02-12 16:19:00
+27,CAT027,Sub-Software 27,Sub-kategori untuk produk spesifik,10,2023-01-07 11:16:56
+28,CAT028,Sub-Audio 28,Sub-kategori untuk produk spesifik,11,2023-02-02 12:38:40
+29,CAT029,Sub-Power Supply 29,Sub-kategori untuk produk spesifik,15,2023-02-01 09:45:22
+30,CAT030,Sub-Cooling Systems 30,Sub-kategori untuk produk spesifik,10,2023-01-12 01:14:13
+31,CAT031,Sub-Mobile Accessories 31,Sub-kategori untuk produk spesifik,1,2023-01-25 06:18:29
+32,CAT032,Sub-Mobile Accessories 32,Sub-kategori untuk produk spesifik,7,2023-02-03 19:39:28
+33,CAT033,Sub-Software 33,Sub-kategori untuk produk spesifik,15,2023-01-04 01:16:39
+34,CAT034,Sub-Smart Home 34,Sub-kategori untuk produk spesifik,1,2023-02-11 15:32:37
+35,CAT035,Sub-Software 35,Sub-kategori untuk produk spesifik,14,2023-02-03 04:30:31
+36,CAT036,Sub-Office Equipment 36,Sub-kategori untuk produk spesifik,11,2023-01-13 10:10:54
+37,CAT037,Sub-Gaming 37,Sub-kategori untuk produk spesifik,2,2023-01-12 15:00:29
+38,CAT038,Sub-Software 38,Sub-kategori untuk produk spesifik,10,2023-01-20 10:01:28
+39,CAT039,Sub-Video 39,Sub-kategori untuk produk spesifik,10,2023-01-23 20:02:13
+40,CAT040,Sub-Smart Home 40,Sub-kategori untuk produk spesifik,14,2023-02-10 23:48:54
+41,CAT041,Sub-Office Equipment 41,Sub-kategori untuk produk spesifik,2,2023-01-19 23:27:00
+42,CAT042,Sub-Networking 42,Sub-kategori untuk produk spesifik,6,2023-02-08 01:18:28
+43,CAT043,Sub-Networking 43,Sub-kategori untuk produk spesifik,3,2023-02-22 18:45:03
+44,CAT044,Sub-Cables & Connectors 44,Sub-kategori untuk produk spesifik,11,2023-01-23 22:38:23
+45,CAT045,Sub-Smart Home 45,Sub-kategori untuk produk spesifik,15,2023-01-07 20:53:16
+46,CAT046,Sub-Services 46,Sub-kategori untuk produk spesifik,13,2023-01-23 22:43:52
+47,CAT047,Sub-Mobile Accessories 47,Sub-kategori untuk produk spesifik,6,2023-02-26 11:38:52
+48,CAT048,Sub-Cooling Systems 48,Sub-kategori untuk produk spesifik,6,2023-01-19 22:20:57
+49,CAT049,Sub-Video 49,Sub-kategori untuk produk spesifik,14,2023-02-04 23:14:48
+50,CAT050,Sub-Services 50,Sub-kategori untuk produk spesifik,9,2023-02-07 12:25:40

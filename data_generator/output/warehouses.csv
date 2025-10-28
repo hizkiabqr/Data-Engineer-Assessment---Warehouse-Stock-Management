@@ -1,0 +1,11 @@
+id,code,name,address,city,province,phone,manager,created_at,created_by,updated_at,updated_by
+1,WH001,Gudang Depok 1,Jl. Industri No. 92,Depok,DI Yogyakarta,02139054092,Ahmad Pratama,2023-01-08 08:42:21,system,,
+2,WH002,Gudang Makassar 2,Jl. Industri No. 654,Makassar,Kalimantan Timur,02157575423,Fitri Wati,2023-01-09 17:59:42,system,,
+3,WH003,Gudang Semarang 3,Jl. Industri No. 485,Semarang,Sulawesi Selatan,02179933373,Hendra Wijaya,2023-01-20 14:01:44,system,,
+4,WH004,Gudang Depok 4,Jl. Industri No. 922,Depok,Sulawesi Selatan,02161483854,Maya Wijaya,2023-01-15 19:10:37,system,,
+5,WH005,Gudang Jakarta 5,Jl. Industri No. 818,Jakarta,DKI Jakarta,02132690665,Hendra Sari,2023-01-15 02:33:59,system,,
+6,WH006,Gudang Surabaya 6,Jl. Industri No. 737,Surabaya,Jawa Timur,02156705488,Siti Pratama,2023-01-21 19:01:00,system,,
+7,WH007,Gudang Jakarta 7,Jl. Industri No. 17,Jakarta,Kalimantan Timur,02142089177,Maya Saputra,2023-01-30 23:44:30,system,,
+8,WH008,Gudang Bandung 8,Jl. Industri No. 897,Bandung,DKI Jakarta,02110522452,Rina Wijaya,2023-01-06 09:25:46,system,,
+9,WH009,Gudang Yogyakarta 9,Jl. Industri No. 112,Yogyakarta,Jawa Barat,02117442314,Rina Lestari,2023-01-17 12:13:53,system,,
+10,WH010,Gudang Depok 10,Jl. Industri No. 829,Depok,DI Yogyakarta,02158305067,Dewi Santoso,2023-01-07 06:28:13,system,,

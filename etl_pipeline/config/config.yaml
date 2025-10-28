@@ -1,0 +1,157 @@
+# ETL Pipeline Configuration File
+# Inventory Analytics System
+
+# Extract Configuration
+extract:
+  # Data source type: 'csv', 'database', 'api'
+  source_type: 'csv'
+  
+  # CSV source configuration
+  csv_path: 'data/raw/'
+  
+  # Database source configuration (optional)
+  db_connection:
+    type: 'postgresql'  # postgresql, mysql, sqlite
+    host: 'localhost'
+    port: 5432
+    database: 'inventory_db'
+    user: 'your_username'
+    password: 'your_password'
+  
+  # Incremental load configuration
+  incremental: true
+  last_extract_file: 'last_extract.yaml'
+  
+  # Data quality configuration
+  data_quality:
+    required_columns:
+      - 'product_id'
+      - 'warehouse_id'
+      - 'quantity'
+      - 'timestamp'
+    null_threshold: 0.05  # 5% max null values
+    duplicate_check: true
+
+# Transform Configuration - Metrics & Analytics
+metrics:
+  # Inventory Metrics
+  inventory:
+    dead_stock_threshold_days: 180
+    slow_moving_threshold_days: 90
+    safety_stock_multiplier: 1.5
+    min_stock_coverage_days: 7
+    max_stock_coverage_days: 30
+    
+  # Warehouse Performance
+  warehouse:
+    utilization_threshold_pct: 85
+    efficiency_window_days: 30
+    
+  # Financial Metrics
+  financial:
+    holding_cost_annual_rate: 0.25  # 25% annual holding cost
+    stockout_cost_multiplier: 2.0   # 2x revenue as opportunity cost
+    abc_thresholds:
+      A: 80   # Top 80% of value
+      B: 95   # Next 15% of value
+      C: 100  # Remaining 5%
+
+# Analytics Configuration
+analytics:
+  # Movement Analytics
+  movement:
+    peak_threshold_percentile: 90
+    seasonality_window_days: 30
+    trend_window_days: 7
+    forecast_periods: 30
+
+# Load Configuration
+load:
+  # Output directory
+  output_dir: 'data/output'
+  
+  # Summary tables
+  create_summary_tables: true
+  
+  # Export formats
+  export_parquet: true
+  export_csv: false
+  
+  # Database loading
+  load_to_database: false
+  database:
+    type: 'postgresql'
+    host: 'localhost'
+    port: 5432
+    database: 'analytics_db'
+    user: 'your_username'
+    password: 'your_password'
+    if_exists: 'replace'  # 'replace', 'append', 'fail'
+
+# Report Configuration
+reports:
+  # Output directory
+  output_dir: 'reports'
+  
+  # Report formats
+  generate_html: true
+  generate_pdf: false
+  generate_excel: true
+  
+  # Report customization
+  include_charts: true
+  top_n_items: 20
+  include_recommendations: true
+
+# Logging Configuration
+logging:
+  level: 'INFO'  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  log_dir: 'logs'
+  log_file_prefix: 'etl_pipeline'
+  max_log_files: 30
+  
+# Performance Configuration
+performance:
+  # Chunk size for large datasets
+  chunk_size: 10000
+  
+  # Parallel processing
+  use_parallel: false
+  n_workers: 4
+  
+  # Memory optimization
+  optimize_memory: true
+  low_memory_mode: false
+
+# Schedule Configuration (for cron/airflow)
+schedule:
+  # Run frequency
+  frequency: 'daily'  # daily, weekly, monthly
+  run_time: '02:00'   # 2 AM
+  
+  # Retry configuration
+  max_retries: 3
+  retry_delay_minutes: 30
+  
+# Notification Configuration (optional)
+notifications:
+  enabled: false
+  email:
+    smtp_server: 'smtp.gmail.com'
+    smtp_port: 587
+    sender: 'etl-pipeline@company.com'
+    recipients:
+      - 'analytics-team@company.com'
+    send_on_success: false
+    send_on_failure: true
+  
+  slack:
+    enabled: false
+    webhook_url: 'https://hooks.slack.com/services/YOUR/WEBHOOK/URL'
+
+# Archive Configuration
+archive:
+  enabled: true
+  archive_after_days: 90
+  archive_location: 'data/archive'
+  compress: true

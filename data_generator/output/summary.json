@@ -1,0 +1,35 @@
+{
+  "generated_at": "2025-10-28T07:31:48.011373",
+  "config": {
+    "num_warehouses": 10,
+    "num_products": 5000,
+    "num_categories": 50,
+    "num_suppliers": 200,
+    "num_stock_records": 100000,
+    "num_stock_movements": 500000,
+    "num_purchase_orders": 100000,
+    "num_sales_orders": 200000,
+    "start_date": "2023-01-01T00:00:00",
+    "end_date": "2025-10-28T00:00:00",
+    "data_quality_issue_rate": 0.05,
+    "pareto_products_pct": 0.2,
+    "pareto_movement_pct": 0.8,
+    "output_dir": "output",
+    "output_format": "csv"
+  },
+  "statistics": {
+    "warehouses": 10,
+    "categories": 50,
+    "suppliers": 200,
+    "products": 5000,
+    "hot_products": 1000,
+    "purchase_orders": 100000,
+    "purchase_order_details": 349683,
+    "sales_orders": 200000,
+    "sales_order_details": 600294,
+    "stock_movements": 500000,
+    "stock_records": 46052,
+    "below_reorder_point": 25032,
+    "audit_logs": 1000
+  }
+}

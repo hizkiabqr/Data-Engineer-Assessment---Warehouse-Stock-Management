@@ -1,0 +1,20 @@
+# Warehouse Data Generator - Python Dependencies
+
+# Progress bar untuk monitoring
+tqdm>=4.65.0
+
+# YAML configuration parser
+PyYAML>=6.0
+
+# Database connectors (optional - uncomment jika butuh direct insert)
+# mysql-connector-python>=8.0.33
+# pymysql>=1.0.3
+# psycopg2-binary>=2.9.6  # untuk PostgreSQL
+
+# Data manipulation (optional - untuk advanced features)
+# pandas>=2.0.0
+# numpy>=1.24.0
+
+# Testing (optional)
+# pytest>=7.3.0
+# pytest-cov>=4.1.0

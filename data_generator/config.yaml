@@ -1,0 +1,177 @@
+# ============================================================================
+# WAREHOUSE DATA GENERATOR - CONFIGURATION FILE
+# ============================================================================
+# Edit file ini untuk customize data generation sesuai kebutuhan testing
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# DATA VOLUME - Jumlah records yang akan di-generate
+# ----------------------------------------------------------------------------
+data_volume:
+  num_warehouses: 10              # Jumlah gudang
+  num_categories: 50              # Jumlah kategori produk
+  num_suppliers: 200              # Jumlah supplier
+  num_products: 5000              # Jumlah produk unik
+  num_purchase_orders: 100000     # Purchase orders dari supplier
+  num_sales_orders: 200000        # Sales orders ke customer
+  num_stock_records: 100000       # Current stock records
+  num_stock_movements: 500000     # Movement history (2 tahun)
+
+# ----------------------------------------------------------------------------
+# TIME RANGE - Periode data historis
+# ----------------------------------------------------------------------------
+time_range:
+  start_date: "2023-01-01"        # Tanggal awal data (YYYY-MM-DD)
+  end_date: "2025-10-28"          # Tanggal akhir data (YYYY-MM-DD)
+  timezone: "Asia/Jakarta"        # Timezone (optional)
+
+# ----------------------------------------------------------------------------
+# BUSINESS RULES - Aturan bisnis dan distribusi data
+# ----------------------------------------------------------------------------
+business_rules:
+  # Pareto Principle (80/20 rule)
+  pareto_products_pct: 0.20       # 20% produk adalah "hot products"
+  pareto_movement_pct: 0.80       # 80% movements dari hot products
+  
+  # Data Quality
+  data_quality_issue_rate: 0.05   # 5% records dengan missing/invalid data
+  
+  # Stock Management
+  default_reorder_point_range: [10, 100]    # Min-Max reorder point
+  default_safety_stock_range: [5, 50]       # Min-Max safety stock
+  
+  # Order Details
+  po_detail_lines_range: [2, 5]   # Jumlah item per Purchase Order
+  so_detail_lines_range: [1, 5]   # Jumlah item per Sales Order
+  
+  # Movement Type Distribution (harus total = 1.0)
+  movement_type_weights:
+    IN: 0.40          # 40% - Barang masuk dari supplier
+    OUT: 0.40         # 40% - Barang keluar ke customer
+    TRANSFER: 0.15    # 15% - Transfer antar gudang
+    ADJUSTMENT: 0.05  # 5% - Stock adjustment/opname
+
+# ----------------------------------------------------------------------------
+# SEASONAL PATTERNS - Produk yang lebih laku di bulan tertentu
+# ----------------------------------------------------------------------------
+seasonal_patterns:
+  Gaming: [6, 7, 12]                # Gaming products peak di Juni, Juli, Desember
+  "Office Equipment": [1, 8, 9]     # Office peak di Januari, Agustus, September
+  Electronics: [11, 12]             # Electronics peak di November, Desember
+  "Smart Home": [1, 6, 12]          # Smart Home peak di Januari, Juni, Desember
+
+# ----------------------------------------------------------------------------
+# OUTPUT CONFIGURATION - Format dan lokasi output
+# ----------------------------------------------------------------------------
+output:
+  output_dir: "output"              # Nama folder output
+  format: "csv"                     # Format: csv, sql, json, parquet
+  
+  # CSV Options
+  csv:
+    delimiter: ","                  # Delimiter CSV
+    encoding: "utf-8"               # Encoding file
+    include_header: true            # Include header row
+  
+  # SQL Options (jika format = sql)
+  sql:
+    batch_size: 1000                # Jumlah INSERT per batch
+    include_create_table: false     # Include CREATE TABLE statements
+    include_truncate: false         # Include TRUNCATE statements
+  
+  # Summary Report
+  generate_summary: true            # Generate summary.json
+  summary_format: "json"            # Format summary: json atau txt
+
+# ----------------------------------------------------------------------------
+# DATABASE CONFIGURATION (Optional - untuk direct insert ke database)
+# ----------------------------------------------------------------------------
+database:
+  enabled: false                    # Set true untuk direct insert
+  type: "mysql"                     # Database type: mysql, postgresql, sqlite
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: ""                      # Password database
+  database: "warehouse_db"          # Nama database
+  charset: "utf8mb4"
+  
+  # Connection Pool
+  pool_size: 5
+  max_overflow: 10
+  
+  # Retry Configuration
+  max_retries: 3
+  retry_delay: 5                    # Delay dalam detik
+
+# ----------------------------------------------------------------------------
+# PERFORMANCE TUNING - Optimasi untuk dataset besar
+# ----------------------------------------------------------------------------
+performance:
+  show_progress: true               # Tampilkan progress bar (requires tqdm)
+  enable_batch_processing: true     # Batch processing untuk memory efficiency
+  batch_size: 10000                 # Ukuran batch
+  clear_memory_after_export: true   # Clear memory setelah export
+  enable_parallel: false            # Parallel processing (experimental)
+  num_workers: 4                    # Jumlah worker untuk parallel
+
+# ----------------------------------------------------------------------------
+# LOCALIZATION - Data lokal Indonesia
+# ----------------------------------------------------------------------------
+localization:
+  language: "id"                    # Bahasa: id (Indonesia), en (English)
+  
+  # Daftar kota di Indonesia
+  cities:
+    - Jakarta
+    - Surabaya
+    - Bandung
+    - Medan
+    - Semarang
+    - Makassar
+    - Palembang
+    - Tangerang
+    - Depok
+    - Bekasi
+    - Bogor
+    - Malang
+    - Yogyakarta
+    - Balikpapan
+    - Pontianak
+  
+  # Daftar provinsi di Indonesia
+  provinces:
+    - DKI Jakarta
+    - Jawa Barat
+    - Jawa Timur
+    - Jawa Tengah
+    - Sumatera Utara
+    - Banten
+    - Sulawesi Selatan
+    - Sumatera Selatan
+    - Kalimantan Timur
+    - DI Yogyakarta
+
+# ----------------------------------------------------------------------------
+# LOGGING - Log file configuration
+# ----------------------------------------------------------------------------
+logging:
+  enabled: true                     # Enable logging
+  level: "INFO"                     # Level: DEBUG, INFO, WARNING, ERROR
+  log_file: "data_generator.log"   # Nama file log
+  log_format: "%(asctime)s - %(levelname)s - %(message)s"
+
+# ----------------------------------------------------------------------------
+# VALIDATION - Validasi data sebelum export
+# ----------------------------------------------------------------------------
+validation:
+  enabled: true                     # Enable validation
+  
+  # Validation Checks
+  check_foreign_keys: true          # Check foreign key integrity
+  check_negative_quantities: true   # Check untuk quantity negatif
+  check_date_ranges: true           # Check tanggal dalam range
+  check_required_fields: true       # Check field yang required
+  
+  # Error Handling
+  strict_mode: false                # false = warning, true = raise error

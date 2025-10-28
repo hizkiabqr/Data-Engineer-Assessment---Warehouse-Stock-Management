@@ -1,0 +1,54 @@
+# ETL Pipeline Requirements
+# Inventory Analytics System
+
+# Core Data Processing
+pandas==2.1.4
+numpy==1.26.2
+scipy==1.11.4
+
+# Database Connectors
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9  # PostgreSQL
+pymysql==1.1.0          # MySQL
+sqlite3==3.44.2         # SQLite (built-in, listed for reference)
+
+# File I/O
+pyarrow==14.0.1         # Parquet support
+openpyxl==3.1.2         # Excel support
+xlsxwriter==3.1.9       # Excel writing
+
+# Configuration
+pyyaml==6.0.1
+
+# Reporting
+reportlab==4.0.7        # PDF generation
+matplotlib==3.8.2       # Plotting (optional)
+seaborn==0.13.0         # Statistical plotting (optional)
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+unittest2==1.1.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Optional: For advanced analytics
+scikit-learn==1.3.2     # Machine learning (optional)
+statsmodels==0.14.0     # Statistical models (optional)
+
+# Optional: For job scheduling
+schedule==1.2.0         # Simple scheduling
+apscheduler==3.10.4     # Advanced scheduling
+
+# Optional: For notifications
+requests==2.31.0        # API calls
+
+# Development Tools
+black==23.12.1          # Code formatting
+flake8==6.1.0           # Linting
+mypy==1.7.1             # Type checking
+
+# Logging
+colorlog==6.8.0         # Colored logging (optional)

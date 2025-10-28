@@ -1,0 +1,1001 @@
+id,table_name,record_id,action,changed_by,changed_at,old_data,new_data,notes
+1,sales_orders,36,INSERT,system,2023-05-03 19:01:41,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+2,sales_orders,524,INSERT,user1,2024-04-12 23:09:36,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+3,sales_orders,931,INSERT,user2,2025-03-17 21:16:28,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+4,products,88,UPDATE,user2,2025-06-20 02:51:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+5,purchase_orders,211,DELETE,system,2025-05-27 21:16:04,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+6,sales_orders,362,UPDATE,system,2025-06-18 08:43:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+7,purchase_orders,155,UPDATE,user1,2025-09-20 12:03:06,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+8,purchase_orders,394,DELETE,admin,2025-08-23 17:30:48,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+9,stock,455,UPDATE,user1,2024-01-02 16:31:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+10,products,511,UPDATE,user2,2023-06-23 05:04:46,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+11,stock,93,INSERT,user1,2025-05-23 12:18:56,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+12,sales_orders,99,UPDATE,user2,2024-09-29 17:07:19,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+13,sales_orders,86,DELETE,admin,2024-06-17 20:19:41,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+14,stock,371,INSERT,user2,2025-05-27 13:30:25,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+15,products,974,INSERT,user2,2024-04-30 21:25:38,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+16,stock,20,DELETE,user1,2025-05-09 05:54:25,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+17,stock,193,INSERT,user2,2023-12-29 00:04:55,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+18,purchase_orders,315,INSERT,user1,2024-03-05 05:37:21,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+19,sales_orders,29,DELETE,admin,2023-02-12 15:19:50,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+20,sales_orders,390,INSERT,user1,2023-02-03 06:00:04,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+21,stock,464,INSERT,user2,2025-05-23 04:28:05,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+22,products,159,INSERT,user2,2024-08-03 12:56:33,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+23,sales_orders,519,DELETE,admin,2024-07-07 23:20:55,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+24,products,909,UPDATE,user2,2024-07-13 09:26:25,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+25,purchase_orders,9,UPDATE,admin,2024-08-01 12:08:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+26,products,329,UPDATE,user2,2024-11-25 19:30:41,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+27,sales_orders,500,UPDATE,user2,2025-07-13 07:15:18,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+28,products,799,UPDATE,user2,2023-05-18 20:08:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+29,purchase_orders,633,INSERT,user2,2023-11-09 07:36:50,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+30,purchase_orders,582,DELETE,user2,2024-09-23 01:40:44,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+31,purchase_orders,596,DELETE,user1,2023-02-06 11:22:07,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+32,purchase_orders,994,INSERT,admin,2023-11-18 05:59:14,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+33,purchase_orders,992,UPDATE,user1,2023-11-26 15:32:48,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+34,sales_orders,790,DELETE,admin,2025-09-18 16:44:36,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+35,sales_orders,494,DELETE,user2,2023-04-01 06:26:18,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+36,stock,906,DELETE,user1,2024-02-13 09:29:29,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+37,stock,342,DELETE,user1,2024-12-10 07:26:43,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+38,purchase_orders,100,INSERT,user2,2024-04-14 01:08:19,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+39,stock,914,INSERT,system,2025-05-03 19:37:41,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+40,stock,761,INSERT,system,2024-12-02 10:20:06,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+41,products,73,DELETE,user1,2024-09-15 06:14:08,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+42,sales_orders,178,INSERT,user2,2024-02-21 08:34:57,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+43,products,480,UPDATE,user1,2023-05-23 05:07:10,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+44,purchase_orders,652,INSERT,user2,2024-01-21 05:11:40,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+45,stock,759,DELETE,system,2024-05-18 12:11:09,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+46,sales_orders,583,INSERT,user1,2023-01-30 20:27:24,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+47,sales_orders,636,DELETE,user2,2025-04-17 13:56:32,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+48,purchase_orders,735,UPDATE,user1,2023-05-24 02:27:19,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+49,sales_orders,122,INSERT,system,2023-05-06 06:52:21,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+50,products,340,DELETE,system,2024-08-27 01:40:35,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+51,sales_orders,506,INSERT,user1,2025-05-15 18:57:39,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+52,purchase_orders,197,INSERT,user1,2023-03-17 13:35:48,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+53,products,451,DELETE,user2,2025-06-20 14:34:05,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+54,sales_orders,409,DELETE,user1,2023-03-07 01:54:07,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+55,stock,517,DELETE,user1,2025-05-24 18:22:09,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+56,purchase_orders,395,DELETE,system,2023-06-08 22:45:14,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+57,stock,686,UPDATE,user2,2025-04-26 11:37:37,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+58,products,815,DELETE,user1,2023-04-25 00:57:46,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+59,stock,642,DELETE,system,2023-01-17 18:00:07,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+60,products,234,UPDATE,user1,2023-10-22 12:42:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+61,stock,846,INSERT,user1,2023-04-25 22:39:51,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+62,stock,94,UPDATE,system,2023-03-17 19:17:27,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+63,stock,967,INSERT,user1,2023-10-13 08:59:43,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+64,products,656,UPDATE,admin,2025-02-11 19:25:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+65,purchase_orders,678,DELETE,system,2025-07-20 10:58:00,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+66,purchase_orders,741,DELETE,system,2025-04-27 12:20:45,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+67,sales_orders,58,UPDATE,admin,2025-02-21 07:46:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+68,sales_orders,499,UPDATE,admin,2024-09-17 22:48:18,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+69,products,618,INSERT,system,2023-09-16 15:20:21,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+70,purchase_orders,975,DELETE,user1,2024-01-15 04:49:38,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+71,products,169,INSERT,user1,2024-01-17 07:51:31,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+72,stock,891,DELETE,admin,2023-10-07 04:50:04,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+73,products,65,INSERT,system,2023-06-06 23:46:31,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+74,sales_orders,641,INSERT,system,2025-10-27 12:21:19,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+75,stock,72,DELETE,user2,2023-05-25 20:38:48,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+76,purchase_orders,759,UPDATE,admin,2023-08-14 22:09:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+77,products,3,UPDATE,system,2025-06-23 23:16:19,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+78,stock,168,DELETE,user1,2025-04-18 17:45:13,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+79,sales_orders,267,INSERT,admin,2025-07-13 06:42:02,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+80,sales_orders,946,INSERT,admin,2024-01-16 02:52:26,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+81,purchase_orders,541,UPDATE,user2,2023-03-14 14:28:47,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+82,products,891,DELETE,system,2024-02-01 04:59:28,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+83,purchase_orders,51,UPDATE,admin,2024-01-16 11:31:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+84,sales_orders,589,INSERT,system,2023-10-14 15:03:30,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+85,stock,527,DELETE,user1,2024-09-13 13:28:08,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+86,purchase_orders,457,UPDATE,system,2024-08-21 08:07:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+87,stock,216,DELETE,user1,2025-03-20 14:14:37,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+88,stock,554,DELETE,system,2024-03-04 13:03:53,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+89,products,199,INSERT,admin,2023-01-17 16:57:39,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+90,sales_orders,638,INSERT,admin,2024-08-24 11:00:42,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+91,purchase_orders,466,DELETE,system,2023-09-25 13:52:11,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+92,products,30,UPDATE,admin,2024-09-21 02:30:35,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+93,stock,375,UPDATE,user2,2024-06-22 19:54:50,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+94,stock,45,DELETE,user2,2023-04-05 11:31:29,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+95,sales_orders,464,INSERT,admin,2025-08-24 02:14:29,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+96,purchase_orders,279,DELETE,user2,2024-01-09 12:47:30,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+97,sales_orders,65,INSERT,system,2025-09-22 22:01:05,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+98,purchase_orders,324,UPDATE,admin,2025-07-20 13:08:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+99,sales_orders,466,INSERT,user2,2025-03-09 00:16:26,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+100,stock,554,UPDATE,system,2024-04-11 05:59:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+101,sales_orders,556,DELETE,user1,2025-10-14 23:14:14,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+102,purchase_orders,66,INSERT,user2,2025-05-19 11:38:26,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+103,sales_orders,866,UPDATE,system,2023-07-21 16:01:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+104,products,474,UPDATE,user1,2024-08-08 09:49:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+105,products,74,INSERT,admin,2024-08-22 16:28:08,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+106,purchase_orders,438,DELETE,user2,2023-08-31 14:42:36,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+107,stock,493,INSERT,system,2024-10-11 05:24:11,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+108,sales_orders,239,DELETE,user2,2025-06-02 10:17:28,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+109,stock,336,DELETE,system,2024-11-07 09:35:35,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+110,purchase_orders,152,DELETE,user1,2025-08-26 19:22:18,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+111,purchase_orders,78,UPDATE,admin,2024-09-05 09:09:37,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+112,products,156,INSERT,system,2024-02-08 14:06:17,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+113,products,933,DELETE,user2,2025-08-17 06:51:06,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+114,purchase_orders,776,DELETE,user2,2024-05-06 07:23:31,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+115,purchase_orders,488,DELETE,admin,2023-12-29 08:02:07,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+116,purchase_orders,879,UPDATE,admin,2024-08-29 05:40:37,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+117,products,441,INSERT,user2,2024-02-26 13:13:16,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+118,stock,247,INSERT,system,2023-06-13 03:43:45,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+119,stock,851,INSERT,admin,2023-07-23 04:12:26,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+120,stock,453,INSERT,admin,2025-08-27 08:33:42,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+121,products,193,INSERT,user1,2023-06-10 16:26:48,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+122,sales_orders,27,INSERT,user1,2025-03-31 22:45:22,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+123,products,692,UPDATE,admin,2024-11-29 04:45:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+124,sales_orders,564,DELETE,admin,2025-08-10 04:01:23,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+125,purchase_orders,751,DELETE,user1,2024-12-17 08:27:16,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+126,stock,677,DELETE,system,2025-06-27 11:14:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+127,products,343,INSERT,user2,2023-03-12 01:19:39,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+128,stock,770,DELETE,user2,2023-04-24 08:52:30,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+129,purchase_orders,243,DELETE,user1,2023-06-20 20:14:36,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+130,sales_orders,806,DELETE,user2,2024-02-10 03:02:58,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+131,products,8,UPDATE,admin,2025-02-14 14:52:41,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+132,products,147,UPDATE,user1,2025-06-01 21:47:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+133,products,58,INSERT,admin,2023-01-27 01:45:13,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+134,purchase_orders,775,INSERT,admin,2023-09-24 02:25:06,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+135,sales_orders,572,DELETE,system,2025-05-25 21:12:34,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+136,purchase_orders,327,UPDATE,user2,2025-02-10 16:13:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+137,stock,694,INSERT,system,2024-07-09 18:51:19,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+138,products,226,UPDATE,user1,2023-10-05 19:39:48,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+139,products,661,DELETE,user1,2024-04-19 16:55:38,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+140,products,208,DELETE,user2,2023-07-10 21:23:01,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+141,products,741,UPDATE,system,2024-11-05 06:42:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+142,purchase_orders,178,INSERT,user2,2023-06-24 06:08:43,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+143,purchase_orders,882,DELETE,user2,2024-07-30 08:45:23,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+144,purchase_orders,975,DELETE,user2,2023-02-28 18:48:49,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+145,stock,398,DELETE,system,2023-07-23 18:54:58,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+146,sales_orders,293,DELETE,user1,2023-08-07 07:25:32,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+147,stock,32,UPDATE,admin,2023-02-21 19:23:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+148,stock,246,UPDATE,user2,2023-09-23 00:49:19,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+149,products,877,DELETE,user1,2023-04-26 02:27:41,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+150,sales_orders,609,DELETE,user1,2025-06-24 01:15:09,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+151,purchase_orders,15,UPDATE,system,2024-07-04 11:01:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+152,purchase_orders,543,DELETE,system,2023-12-17 22:15:09,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+153,sales_orders,343,UPDATE,user1,2023-06-30 08:59:34,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+154,products,608,INSERT,system,2023-01-09 14:23:22,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+155,purchase_orders,144,UPDATE,system,2025-02-07 02:04:20,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+156,sales_orders,242,UPDATE,user1,2023-11-11 06:36:27,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+157,stock,185,DELETE,system,2024-03-20 13:36:50,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+158,stock,177,INSERT,admin,2024-03-16 21:42:45,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+159,stock,764,INSERT,system,2023-10-16 03:59:30,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+160,sales_orders,239,DELETE,user2,2024-01-27 07:14:58,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+161,products,413,UPDATE,user1,2024-05-25 09:10:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+162,products,213,UPDATE,system,2025-05-17 17:15:42,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+163,products,453,DELETE,system,2025-02-14 01:23:06,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+164,products,866,UPDATE,user2,2024-04-11 07:47:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+165,purchase_orders,553,DELETE,system,2023-03-27 18:52:56,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+166,stock,736,INSERT,admin,2025-01-29 23:44:48,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+167,stock,511,INSERT,user1,2023-08-27 17:37:34,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+168,products,666,UPDATE,system,2024-07-02 14:21:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+169,purchase_orders,131,INSERT,admin,2023-09-11 18:45:41,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+170,stock,981,UPDATE,user1,2023-02-20 11:46:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+171,purchase_orders,732,DELETE,user1,2023-08-28 16:45:59,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+172,stock,217,DELETE,user2,2023-09-28 21:52:32,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+173,products,254,INSERT,admin,2023-05-17 12:42:46,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+174,products,664,UPDATE,admin,2023-11-21 22:03:14,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+175,sales_orders,781,DELETE,user2,2025-06-24 23:06:17,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+176,products,243,INSERT,admin,2023-12-01 05:03:18,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+177,stock,727,UPDATE,user1,2025-03-24 07:58:32,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+178,products,697,UPDATE,user1,2023-12-10 07:26:24,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+179,sales_orders,796,INSERT,system,2023-12-16 23:05:06,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+180,sales_orders,105,UPDATE,admin,2024-08-09 18:53:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+181,purchase_orders,821,DELETE,system,2025-02-04 08:39:05,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+182,stock,853,INSERT,user1,2025-03-08 01:45:59,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+183,products,987,INSERT,system,2025-06-17 15:33:04,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+184,stock,513,DELETE,admin,2025-01-13 07:47:40,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+185,products,23,INSERT,admin,2023-06-03 04:18:22,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+186,purchase_orders,810,UPDATE,user1,2023-08-06 00:52:57,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+187,purchase_orders,865,UPDATE,user2,2023-12-12 21:03:01,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+188,stock,774,UPDATE,system,2024-11-28 20:36:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+189,sales_orders,276,DELETE,user2,2023-09-30 00:27:18,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+190,products,46,DELETE,system,2023-05-23 23:35:52,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+191,purchase_orders,165,INSERT,admin,2024-08-02 07:29:36,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+192,sales_orders,447,UPDATE,admin,2025-10-08 03:10:52,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+193,purchase_orders,379,DELETE,admin,2023-05-02 18:04:44,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+194,products,756,INSERT,admin,2023-10-05 23:33:01,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+195,sales_orders,391,UPDATE,system,2025-09-17 22:55:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+196,stock,44,UPDATE,user1,2025-06-02 12:49:14,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+197,sales_orders,591,UPDATE,system,2025-06-11 18:04:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+198,sales_orders,114,INSERT,admin,2023-06-20 09:29:08,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+199,purchase_orders,716,UPDATE,system,2024-12-09 15:22:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+200,sales_orders,356,UPDATE,user1,2024-05-30 12:46:32,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+201,products,889,INSERT,user1,2024-08-25 10:10:33,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+202,stock,981,DELETE,user2,2023-02-06 23:50:22,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+203,sales_orders,156,DELETE,system,2025-01-03 16:00:48,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+204,purchase_orders,893,UPDATE,user2,2025-06-10 11:00:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+205,products,202,DELETE,user2,2024-06-22 07:20:39,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+206,sales_orders,2,UPDATE,admin,2023-04-25 20:37:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+207,purchase_orders,52,UPDATE,user2,2025-07-10 23:17:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+208,purchase_orders,951,DELETE,admin,2023-11-19 19:43:20,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+209,products,408,UPDATE,user1,2025-03-26 22:11:48,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+210,products,941,INSERT,admin,2024-03-05 04:38:56,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+211,products,389,INSERT,system,2023-11-08 12:51:59,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+212,purchase_orders,478,DELETE,user2,2023-09-15 16:22:52,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+213,sales_orders,410,INSERT,admin,2025-05-05 11:08:49,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+214,stock,527,DELETE,system,2024-08-06 15:07:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+215,stock,846,INSERT,user1,2023-04-25 04:13:17,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+216,products,209,DELETE,system,2023-03-09 16:01:09,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+217,sales_orders,555,DELETE,system,2023-03-03 04:09:41,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+218,purchase_orders,959,DELETE,admin,2023-11-04 12:06:19,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+219,purchase_orders,979,DELETE,system,2023-09-03 09:17:44,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+220,stock,306,DELETE,user2,2023-03-09 00:13:12,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+221,purchase_orders,909,UPDATE,user2,2023-09-20 15:33:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+222,purchase_orders,181,UPDATE,system,2024-09-23 22:58:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+223,purchase_orders,774,INSERT,system,2023-04-16 04:18:48,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+224,products,204,DELETE,system,2025-07-12 05:13:36,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+225,stock,792,UPDATE,user2,2024-08-04 14:18:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+226,purchase_orders,511,UPDATE,admin,2023-05-17 11:47:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+227,products,789,UPDATE,system,2025-09-20 14:06:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+228,sales_orders,1,INSERT,user1,2025-08-02 15:54:09,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+229,sales_orders,748,DELETE,system,2023-06-11 00:30:09,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+230,stock,710,DELETE,user1,2024-02-05 02:13:38,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+231,products,353,INSERT,system,2024-02-08 11:42:50,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+232,sales_orders,839,INSERT,user1,2025-06-06 15:27:24,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+233,products,972,DELETE,user1,2024-10-14 11:35:45,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+234,products,779,DELETE,user1,2024-01-28 15:45:42,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+235,products,984,INSERT,admin,2025-10-26 15:29:58,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+236,sales_orders,216,DELETE,admin,2024-06-25 12:07:20,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+237,sales_orders,597,DELETE,user2,2024-06-11 09:40:12,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+238,sales_orders,771,UPDATE,system,2025-10-25 05:06:14,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+239,purchase_orders,360,DELETE,system,2023-04-06 04:43:34,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+240,purchase_orders,10,INSERT,admin,2024-12-10 06:55:00,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+241,purchase_orders,322,DELETE,system,2023-09-12 14:00:44,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+242,stock,181,INSERT,system,2025-01-08 05:59:28,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+243,products,118,INSERT,user2,2024-01-17 22:54:33,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+244,products,512,UPDATE,admin,2023-11-04 04:56:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+245,stock,928,INSERT,system,2023-06-03 09:10:24,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+246,purchase_orders,664,INSERT,user1,2024-03-10 02:55:26,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+247,purchase_orders,387,INSERT,user2,2024-02-28 02:15:34,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+248,stock,675,DELETE,system,2024-07-06 17:36:44,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+249,purchase_orders,770,UPDATE,user1,2023-03-05 07:59:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+250,stock,459,DELETE,system,2024-06-11 04:33:12,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+251,stock,315,UPDATE,user2,2023-05-14 11:12:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+252,stock,699,DELETE,system,2025-04-26 12:07:50,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+253,sales_orders,697,DELETE,user1,2023-01-04 23:14:22,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+254,sales_orders,880,DELETE,admin,2024-04-23 13:12:46,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+255,sales_orders,587,UPDATE,user1,2024-07-13 14:33:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+256,sales_orders,44,DELETE,admin,2023-09-11 22:16:47,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+257,stock,911,DELETE,admin,2025-02-03 08:30:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+258,purchase_orders,947,INSERT,user1,2024-08-13 00:04:33,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+259,products,712,INSERT,system,2023-04-17 08:38:50,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+260,stock,742,UPDATE,admin,2023-11-26 23:50:21,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+261,stock,655,UPDATE,user1,2024-08-20 07:40:58,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+262,stock,42,INSERT,user2,2025-08-21 03:37:25,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+263,stock,552,DELETE,admin,2025-10-15 05:41:49,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+264,stock,26,DELETE,user1,2023-08-06 00:47:37,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+265,stock,765,UPDATE,user1,2024-09-11 04:03:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+266,stock,576,DELETE,user1,2023-11-10 08:39:35,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+267,sales_orders,953,DELETE,admin,2025-01-16 21:28:55,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+268,products,148,INSERT,system,2023-08-16 03:35:08,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+269,stock,934,INSERT,user1,2025-02-04 11:15:23,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+270,purchase_orders,140,DELETE,system,2023-09-19 04:08:04,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+271,sales_orders,961,UPDATE,system,2024-08-27 06:49:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+272,products,533,UPDATE,system,2023-05-01 19:54:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+273,sales_orders,823,DELETE,admin,2023-09-10 10:52:08,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+274,purchase_orders,141,DELETE,user1,2025-07-01 18:33:53,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+275,stock,152,INSERT,user2,2023-03-04 10:08:08,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+276,purchase_orders,32,UPDATE,user2,2023-01-30 18:46:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+277,stock,647,INSERT,user2,2023-02-17 05:24:50,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+278,sales_orders,750,UPDATE,user2,2023-04-25 16:30:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+279,sales_orders,84,INSERT,system,2023-10-09 05:09:46,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+280,purchase_orders,87,UPDATE,user2,2023-08-09 21:29:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+281,sales_orders,499,DELETE,user2,2023-05-22 06:03:54,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+282,stock,853,UPDATE,user2,2023-07-17 10:00:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+283,products,829,INSERT,user1,2024-05-06 09:16:37,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+284,stock,645,INSERT,user2,2023-09-02 20:28:20,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+285,purchase_orders,701,UPDATE,user2,2024-01-25 03:12:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+286,sales_orders,341,DELETE,system,2025-07-19 10:27:34,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+287,products,503,DELETE,system,2025-03-05 08:06:30,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+288,products,895,DELETE,user1,2024-01-18 20:20:36,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+289,products,494,DELETE,admin,2025-07-20 13:32:53,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+290,products,751,INSERT,system,2024-01-22 11:51:28,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+291,purchase_orders,951,UPDATE,system,2023-02-21 07:05:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+292,sales_orders,402,UPDATE,system,2024-02-08 17:05:29,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+293,stock,720,UPDATE,user1,2024-10-10 18:27:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+294,stock,377,UPDATE,system,2023-12-24 21:04:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+295,sales_orders,141,UPDATE,admin,2024-01-21 10:04:34,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+296,stock,90,DELETE,admin,2024-10-08 07:47:43,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+297,sales_orders,104,DELETE,admin,2023-11-05 03:29:32,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+298,products,887,DELETE,user2,2025-09-26 00:37:15,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+299,stock,711,UPDATE,system,2024-03-17 22:45:19,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+300,purchase_orders,49,UPDATE,admin,2024-02-03 06:08:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+301,sales_orders,146,DELETE,system,2025-04-24 01:12:57,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+302,sales_orders,210,DELETE,admin,2023-12-02 18:15:55,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+303,sales_orders,161,UPDATE,admin,2023-08-07 08:19:41,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+304,stock,484,DELETE,user1,2023-06-11 16:11:27,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+305,stock,361,DELETE,user2,2024-02-12 10:11:58,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+306,sales_orders,218,UPDATE,admin,2025-07-30 18:16:16,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+307,stock,488,DELETE,system,2024-06-09 13:01:44,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+308,products,837,INSERT,user1,2023-12-02 09:31:56,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+309,stock,304,UPDATE,user2,2023-06-13 16:56:49,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+310,stock,281,INSERT,admin,2025-10-20 12:51:22,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+311,sales_orders,778,INSERT,user2,2023-06-28 10:02:40,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+312,stock,167,UPDATE,admin,2023-06-30 03:35:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+313,purchase_orders,580,UPDATE,user1,2024-10-08 17:50:24,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+314,products,342,INSERT,system,2023-12-31 13:08:57,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+315,products,515,INSERT,admin,2024-08-29 14:46:40,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+316,purchase_orders,779,DELETE,user2,2024-05-10 17:57:04,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+317,products,965,UPDATE,user1,2025-08-05 04:26:02,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+318,sales_orders,189,INSERT,system,2024-12-31 20:02:25,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+319,purchase_orders,42,DELETE,user1,2025-01-30 15:29:56,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+320,sales_orders,920,DELETE,user2,2025-10-18 20:35:51,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+321,products,574,UPDATE,user2,2023-12-14 22:44:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+322,sales_orders,276,DELETE,user1,2024-02-02 22:52:55,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+323,products,761,UPDATE,admin,2024-04-14 00:45:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+324,products,973,UPDATE,user2,2023-07-29 19:04:44,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+325,sales_orders,64,INSERT,admin,2025-10-06 18:17:21,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+326,purchase_orders,437,UPDATE,system,2024-04-02 04:57:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+327,products,593,INSERT,user2,2024-03-29 17:10:39,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+328,stock,558,DELETE,user2,2025-03-09 23:02:46,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+329,stock,661,DELETE,admin,2025-02-04 18:32:13,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+330,purchase_orders,290,UPDATE,user2,2024-04-09 02:02:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+331,stock,919,INSERT,user2,2025-06-11 10:05:18,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+332,sales_orders,852,UPDATE,user1,2025-02-25 12:49:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+333,purchase_orders,610,DELETE,user1,2024-12-29 09:46:01,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+334,purchase_orders,490,DELETE,admin,2023-04-08 02:15:34,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+335,products,412,INSERT,user2,2025-08-22 22:20:13,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+336,products,192,DELETE,system,2025-01-29 12:25:11,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+337,products,581,INSERT,system,2023-05-28 14:54:12,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+338,stock,480,INSERT,admin,2023-04-04 01:56:50,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+339,purchase_orders,355,DELETE,user2,2024-02-26 15:34:17,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+340,purchase_orders,700,INSERT,admin,2024-09-30 13:58:43,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+341,products,461,UPDATE,system,2025-07-17 06:26:06,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+342,products,310,UPDATE,user2,2023-07-13 11:08:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+343,stock,889,INSERT,user2,2023-06-14 02:37:15,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+344,sales_orders,462,UPDATE,system,2024-09-26 13:19:43,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+345,products,412,DELETE,system,2025-01-03 13:09:31,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+346,stock,847,UPDATE,system,2024-07-30 21:31:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+347,products,294,DELETE,user2,2024-06-08 06:09:55,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+348,purchase_orders,636,DELETE,user1,2024-09-28 23:14:21,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+349,purchase_orders,351,DELETE,admin,2025-10-13 19:32:08,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+350,stock,673,UPDATE,system,2024-04-29 18:50:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+351,products,34,DELETE,user1,2023-02-09 05:03:55,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+352,products,98,UPDATE,user2,2024-03-29 09:10:23,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+353,products,188,UPDATE,user2,2023-10-23 12:09:34,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+354,products,734,DELETE,user1,2025-01-21 16:45:02,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+355,stock,478,UPDATE,system,2023-08-06 18:58:06,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+356,stock,853,UPDATE,user1,2024-10-27 23:20:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+357,stock,869,INSERT,user1,2023-09-12 22:53:16,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+358,stock,348,DELETE,system,2025-08-25 06:38:34,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+359,purchase_orders,937,INSERT,admin,2024-12-16 20:46:39,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+360,stock,588,DELETE,system,2024-01-04 04:37:08,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+361,purchase_orders,714,DELETE,system,2024-07-24 23:59:02,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+362,sales_orders,958,UPDATE,admin,2025-07-06 13:26:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+363,sales_orders,536,DELETE,user1,2024-11-16 17:34:18,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+364,sales_orders,530,INSERT,user1,2024-11-28 23:27:09,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+365,purchase_orders,64,UPDATE,admin,2023-06-15 04:00:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+366,sales_orders,781,DELETE,user2,2023-10-30 08:59:52,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+367,products,24,UPDATE,system,2024-03-13 21:20:42,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+368,products,171,UPDATE,user1,2024-03-12 05:38:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+369,sales_orders,40,INSERT,admin,2024-03-10 06:53:44,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+370,products,408,DELETE,user1,2024-06-19 19:26:35,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+371,stock,434,UPDATE,user1,2023-02-14 07:32:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+372,stock,868,INSERT,user2,2023-02-02 23:23:50,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+373,products,866,INSERT,admin,2024-04-22 07:31:12,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+374,purchase_orders,666,INSERT,user2,2024-12-25 14:36:43,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+375,products,166,DELETE,admin,2024-03-01 13:18:00,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+376,stock,108,UPDATE,user2,2023-07-07 10:03:57,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+377,purchase_orders,3,INSERT,user2,2023-10-04 14:41:56,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+378,products,216,INSERT,user2,2025-01-08 16:27:24,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+379,products,971,DELETE,user2,2024-01-01 12:52:14,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+380,sales_orders,606,DELETE,user2,2023-08-17 20:31:45,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+381,products,243,UPDATE,user2,2024-05-23 12:30:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+382,stock,330,DELETE,user1,2023-04-30 04:33:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+383,sales_orders,432,DELETE,system,2023-05-22 07:56:26,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+384,sales_orders,263,UPDATE,admin,2023-06-04 12:29:49,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+385,products,435,UPDATE,user1,2024-12-29 17:03:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+386,purchase_orders,335,INSERT,admin,2023-05-08 23:13:50,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+387,purchase_orders,433,DELETE,admin,2023-09-16 13:20:22,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+388,sales_orders,647,INSERT,admin,2025-05-29 00:21:58,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+389,purchase_orders,513,UPDATE,user2,2024-04-02 00:12:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+390,purchase_orders,395,DELETE,user2,2023-06-11 05:21:04,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+391,purchase_orders,688,INSERT,user2,2023-03-17 16:13:53,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+392,stock,133,INSERT,system,2025-04-27 03:55:01,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+393,sales_orders,700,UPDATE,user2,2023-05-10 19:40:53,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+394,products,20,INSERT,user2,2025-05-10 11:17:46,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+395,products,905,UPDATE,user1,2024-06-19 10:39:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+396,sales_orders,612,DELETE,admin,2024-09-17 05:50:57,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+397,stock,85,DELETE,user2,2023-08-26 10:43:28,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+398,purchase_orders,553,DELETE,system,2023-12-31 00:24:18,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+399,products,709,INSERT,admin,2023-07-23 23:47:42,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+400,purchase_orders,114,INSERT,system,2024-10-02 16:09:50,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+401,sales_orders,224,DELETE,user1,2023-12-20 15:15:09,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+402,products,446,UPDATE,user2,2023-11-10 03:47:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+403,products,699,UPDATE,user2,2023-05-19 00:18:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+404,purchase_orders,732,UPDATE,user1,2023-09-06 21:04:37,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+405,sales_orders,840,UPDATE,user2,2025-10-01 00:49:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+406,products,89,INSERT,admin,2025-04-15 17:16:04,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+407,stock,412,DELETE,admin,2024-05-05 00:09:24,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+408,stock,61,DELETE,admin,2025-03-12 00:58:37,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+409,purchase_orders,776,DELETE,user2,2023-02-13 19:49:22,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+410,products,399,UPDATE,user1,2024-09-16 07:05:35,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+411,purchase_orders,840,INSERT,admin,2024-12-01 05:17:37,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+412,purchase_orders,518,UPDATE,user1,2023-07-08 15:52:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+413,sales_orders,132,INSERT,system,2023-01-18 12:51:09,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+414,purchase_orders,271,DELETE,user1,2024-12-14 04:46:52,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+415,purchase_orders,278,DELETE,user2,2023-08-31 10:16:53,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+416,purchase_orders,457,UPDATE,user1,2025-06-07 17:18:46,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+417,purchase_orders,893,UPDATE,admin,2024-07-26 12:53:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+418,sales_orders,82,INSERT,user1,2024-12-15 08:53:06,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+419,products,95,DELETE,admin,2023-02-18 20:53:40,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+420,products,18,DELETE,system,2025-02-13 21:50:43,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+421,products,655,INSERT,admin,2023-10-26 11:48:22,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+422,stock,812,INSERT,user2,2023-01-11 17:24:38,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+423,products,845,DELETE,system,2023-10-25 08:39:00,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+424,purchase_orders,506,DELETE,user2,2023-07-09 12:28:19,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+425,products,519,INSERT,user2,2023-08-09 05:48:54,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+426,sales_orders,80,INSERT,admin,2025-04-30 21:47:12,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+427,purchase_orders,475,INSERT,admin,2023-04-21 04:34:22,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+428,purchase_orders,164,INSERT,admin,2024-05-13 02:40:52,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+429,products,26,UPDATE,admin,2024-07-09 17:09:44,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+430,stock,301,UPDATE,admin,2024-04-07 11:33:35,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+431,stock,473,UPDATE,system,2025-08-19 08:42:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+432,purchase_orders,552,INSERT,system,2023-08-29 16:00:00,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+433,purchase_orders,166,INSERT,admin,2023-09-06 11:04:59,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+434,stock,142,DELETE,admin,2024-04-28 03:42:53,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+435,stock,794,INSERT,admin,2025-08-21 20:26:35,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+436,products,718,DELETE,system,2023-05-19 12:11:49,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+437,products,265,INSERT,admin,2023-04-17 22:32:14,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+438,purchase_orders,491,INSERT,user2,2025-03-14 01:22:19,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+439,products,525,INSERT,system,2023-12-30 03:19:24,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+440,purchase_orders,510,INSERT,admin,2024-05-07 11:57:30,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+441,products,535,DELETE,user1,2023-11-25 08:13:55,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+442,stock,184,DELETE,user1,2023-04-06 04:05:15,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+443,stock,237,UPDATE,system,2024-03-19 02:33:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+444,sales_orders,835,UPDATE,user2,2024-03-18 21:34:20,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+445,products,946,INSERT,user1,2024-06-10 00:06:03,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+446,stock,583,DELETE,admin,2024-02-23 04:17:39,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+447,sales_orders,57,DELETE,user2,2023-02-09 11:40:53,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+448,purchase_orders,599,DELETE,admin,2023-06-03 18:06:05,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+449,purchase_orders,668,DELETE,user2,2025-03-06 05:21:53,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+450,purchase_orders,89,UPDATE,system,2023-06-14 10:09:25,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+451,sales_orders,615,DELETE,admin,2025-08-13 04:37:13,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+452,products,305,UPDATE,admin,2023-08-14 13:15:21,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+453,stock,382,INSERT,user1,2025-08-02 08:07:22,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+454,products,17,DELETE,system,2025-09-13 21:58:39,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+455,purchase_orders,771,DELETE,admin,2024-12-03 15:10:09,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+456,products,899,INSERT,system,2024-08-13 10:47:43,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+457,sales_orders,886,UPDATE,admin,2023-04-18 15:41:17,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+458,purchase_orders,52,UPDATE,system,2023-03-14 03:17:24,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+459,products,77,UPDATE,user1,2024-02-25 01:14:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+460,sales_orders,561,INSERT,user2,2023-12-20 10:32:33,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+461,sales_orders,923,INSERT,system,2025-01-11 01:28:37,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+462,sales_orders,895,INSERT,user1,2023-05-04 21:17:05,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+463,stock,427,INSERT,system,2023-07-23 01:29:16,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+464,purchase_orders,876,UPDATE,admin,2023-06-05 11:46:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+465,stock,178,UPDATE,user1,2023-06-02 01:48:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+466,products,542,DELETE,admin,2025-10-02 23:34:05,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+467,products,262,UPDATE,system,2025-04-20 07:10:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+468,purchase_orders,426,UPDATE,user1,2024-07-04 08:41:24,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+469,stock,329,UPDATE,user1,2024-11-25 17:23:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+470,purchase_orders,398,UPDATE,user1,2023-12-13 20:06:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+471,purchase_orders,87,INSERT,system,2025-02-19 16:49:56,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+472,sales_orders,634,DELETE,user1,2023-02-12 11:32:55,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+473,stock,25,INSERT,admin,2025-03-17 12:53:59,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+474,stock,937,INSERT,admin,2024-02-22 21:28:57,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+475,products,584,DELETE,admin,2025-06-09 19:32:13,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+476,purchase_orders,258,UPDATE,user1,2024-11-08 20:00:43,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+477,stock,738,UPDATE,admin,2023-12-29 08:07:18,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+478,purchase_orders,192,DELETE,admin,2024-04-01 10:32:21,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+479,products,908,INSERT,user2,2024-06-17 12:10:03,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+480,purchase_orders,979,INSERT,system,2024-04-02 21:35:51,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+481,products,204,DELETE,user2,2023-06-24 20:11:17,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+482,sales_orders,207,INSERT,user2,2024-09-06 15:04:38,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+483,purchase_orders,93,DELETE,user2,2023-08-20 10:35:59,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+484,products,845,DELETE,admin,2025-10-08 14:17:39,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+485,sales_orders,438,UPDATE,system,2024-08-31 03:38:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+486,stock,751,DELETE,user1,2024-12-01 19:42:15,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+487,sales_orders,683,INSERT,user2,2025-03-22 02:29:04,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+488,sales_orders,962,UPDATE,system,2023-03-21 04:01:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+489,sales_orders,205,INSERT,system,2023-12-01 22:41:48,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+490,stock,425,INSERT,user1,2024-05-06 02:13:27,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+491,purchase_orders,620,INSERT,admin,2025-02-26 09:56:59,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+492,products,634,INSERT,admin,2024-01-21 23:02:46,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+493,sales_orders,41,UPDATE,admin,2024-08-04 11:44:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+494,products,874,INSERT,user1,2025-05-28 13:57:14,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+495,products,50,INSERT,user2,2024-06-07 18:57:49,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+496,purchase_orders,892,DELETE,system,2025-01-19 12:50:24,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+497,products,9,INSERT,user1,2023-06-10 16:14:17,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+498,products,489,DELETE,admin,2024-05-11 14:16:54,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+499,stock,2,INSERT,system,2025-10-22 06:33:05,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+500,stock,53,INSERT,user2,2023-05-07 08:10:15,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+501,products,328,INSERT,user1,2024-06-10 04:05:35,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+502,stock,622,UPDATE,user1,2023-09-18 23:22:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+503,products,539,DELETE,admin,2025-01-04 19:03:47,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+504,purchase_orders,706,UPDATE,admin,2025-03-23 04:11:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+505,products,996,DELETE,user1,2023-08-03 16:54:49,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+506,sales_orders,785,INSERT,user1,2025-02-16 05:23:53,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+507,stock,56,DELETE,system,2025-06-01 18:40:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+508,purchase_orders,93,DELETE,user1,2024-03-30 04:15:03,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+509,stock,839,DELETE,user1,2025-07-08 16:05:53,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+510,stock,32,INSERT,user1,2023-10-22 02:02:56,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+511,sales_orders,667,INSERT,system,2024-10-25 17:07:08,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+512,purchase_orders,70,DELETE,system,2023-04-29 11:33:35,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+513,sales_orders,665,INSERT,admin,2025-02-05 10:30:26,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+514,purchase_orders,455,INSERT,user2,2025-09-25 04:21:45,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+515,sales_orders,771,DELETE,system,2024-01-14 03:22:27,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+516,purchase_orders,67,UPDATE,user1,2023-05-08 12:05:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+517,sales_orders,778,INSERT,admin,2025-08-16 08:58:57,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+518,stock,761,DELETE,system,2024-01-26 21:05:26,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+519,sales_orders,865,INSERT,user2,2024-01-06 00:39:25,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+520,products,901,UPDATE,user2,2024-08-21 15:51:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+521,products,961,UPDATE,admin,2025-01-30 01:08:15,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+522,stock,914,INSERT,system,2025-01-27 12:48:18,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+523,purchase_orders,575,UPDATE,user2,2025-04-18 06:39:29,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+524,products,571,DELETE,admin,2024-09-04 01:58:10,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+525,stock,310,INSERT,user2,2023-11-18 04:47:23,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+526,purchase_orders,51,UPDATE,admin,2024-10-07 15:56:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+527,stock,433,INSERT,admin,2024-09-22 01:27:38,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+528,stock,436,DELETE,admin,2025-10-20 13:35:19,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+529,purchase_orders,362,DELETE,user1,2024-07-19 09:08:08,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+530,stock,160,UPDATE,user1,2023-07-10 15:41:14,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+531,purchase_orders,404,DELETE,admin,2025-10-02 19:15:51,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+532,products,971,UPDATE,system,2024-04-02 03:43:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+533,sales_orders,208,INSERT,user1,2025-08-02 05:51:59,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+534,purchase_orders,78,UPDATE,user2,2023-01-25 04:53:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+535,purchase_orders,776,UPDATE,user1,2025-03-07 18:38:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+536,stock,29,DELETE,user1,2023-12-16 12:09:44,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+537,stock,28,INSERT,admin,2025-07-28 04:45:56,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+538,stock,641,UPDATE,user2,2024-07-21 17:57:36,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+539,products,483,DELETE,admin,2025-04-11 08:12:51,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+540,purchase_orders,878,UPDATE,admin,2023-05-29 02:34:42,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+541,products,392,UPDATE,user2,2025-09-08 15:08:04,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+542,sales_orders,523,DELETE,user2,2024-12-13 12:46:23,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+543,purchase_orders,994,DELETE,admin,2025-06-07 06:06:46,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+544,sales_orders,778,INSERT,user2,2024-08-07 19:13:32,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+545,sales_orders,404,UPDATE,admin,2025-06-30 13:54:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+546,stock,140,INSERT,user2,2025-08-29 18:18:15,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+547,products,260,UPDATE,user2,2025-01-18 08:01:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+548,sales_orders,291,INSERT,user1,2023-03-19 08:11:49,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+549,sales_orders,535,UPDATE,user1,2024-02-22 22:10:03,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+550,stock,450,DELETE,user2,2024-08-22 10:57:00,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+551,stock,135,DELETE,user2,2024-03-25 21:39:16,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+552,products,322,DELETE,user2,2024-06-12 09:46:28,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+553,purchase_orders,479,DELETE,user1,2025-05-07 08:20:16,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+554,sales_orders,954,DELETE,admin,2023-09-02 13:54:05,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+555,sales_orders,461,UPDATE,user1,2025-05-23 01:39:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+556,purchase_orders,49,DELETE,user1,2023-11-25 08:09:32,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+557,purchase_orders,153,DELETE,system,2023-01-28 06:13:26,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+558,stock,311,DELETE,user1,2023-10-07 00:37:42,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+559,purchase_orders,963,DELETE,admin,2025-09-25 02:20:16,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+560,products,654,DELETE,admin,2024-08-31 10:45:21,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+561,sales_orders,21,UPDATE,user1,2023-01-03 19:26:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+562,products,191,INSERT,user2,2025-03-22 00:21:49,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+563,purchase_orders,342,DELETE,user2,2023-08-07 22:07:58,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+564,products,604,UPDATE,system,2025-03-23 11:17:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+565,stock,760,DELETE,user2,2023-01-10 20:00:04,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+566,products,95,INSERT,user2,2024-12-04 13:51:02,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+567,products,306,UPDATE,user1,2025-09-08 00:24:35,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+568,purchase_orders,189,DELETE,user1,2023-04-20 00:18:13,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+569,stock,337,DELETE,system,2023-06-23 18:03:33,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+570,products,847,UPDATE,admin,2025-01-16 20:54:50,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+571,purchase_orders,425,UPDATE,user2,2025-10-09 01:01:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+572,stock,347,DELETE,system,2024-05-29 00:21:13,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+573,purchase_orders,4,DELETE,user2,2024-08-08 08:34:09,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+574,sales_orders,257,UPDATE,admin,2024-12-10 16:42:32,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+575,purchase_orders,634,INSERT,user1,2024-07-12 20:13:48,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+576,stock,470,UPDATE,admin,2023-03-22 00:55:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+577,stock,599,INSERT,admin,2023-04-19 00:04:37,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+578,stock,285,UPDATE,user2,2023-02-24 11:32:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+579,products,849,INSERT,system,2025-05-15 13:31:39,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+580,stock,196,DELETE,user1,2025-08-23 01:27:23,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+581,sales_orders,831,DELETE,system,2023-01-10 16:39:38,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+582,purchase_orders,523,DELETE,admin,2023-11-29 03:30:58,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+583,sales_orders,212,INSERT,system,2025-07-30 16:13:24,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+584,sales_orders,642,INSERT,admin,2025-04-21 00:38:23,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+585,purchase_orders,262,INSERT,user2,2024-01-28 00:24:53,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+586,purchase_orders,996,UPDATE,user1,2024-09-30 16:42:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+587,purchase_orders,354,INSERT,user2,2024-07-29 08:32:37,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+588,products,140,DELETE,admin,2024-08-08 06:29:46,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+589,purchase_orders,506,UPDATE,system,2025-07-28 17:24:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+590,sales_orders,523,INSERT,system,2023-10-30 18:09:11,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+591,purchase_orders,730,UPDATE,admin,2023-08-28 21:16:04,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+592,stock,448,INSERT,admin,2024-02-15 22:44:15,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+593,sales_orders,773,DELETE,user2,2025-04-17 03:54:21,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+594,purchase_orders,158,DELETE,user2,2024-04-11 08:49:46,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+595,stock,746,INSERT,admin,2024-10-03 11:38:40,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+596,products,419,UPDATE,system,2024-05-19 14:26:15,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+597,products,121,UPDATE,system,2025-05-03 20:51:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+598,purchase_orders,288,INSERT,user2,2023-07-21 02:05:31,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+599,sales_orders,903,DELETE,user1,2024-10-31 20:28:37,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+600,products,283,INSERT,admin,2025-09-13 13:21:10,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+601,stock,491,INSERT,user2,2025-06-09 21:31:08,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+602,products,276,DELETE,admin,2024-05-23 01:17:57,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+603,stock,111,UPDATE,user1,2025-07-19 07:03:16,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+604,sales_orders,591,INSERT,admin,2024-04-22 07:56:20,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+605,products,904,INSERT,admin,2025-10-01 12:48:07,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+606,purchase_orders,434,DELETE,system,2023-05-21 04:23:07,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+607,stock,255,UPDATE,system,2024-01-29 04:51:21,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+608,products,532,INSERT,admin,2025-09-11 03:43:14,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+609,sales_orders,677,UPDATE,user1,2024-03-19 15:45:21,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+610,stock,159,DELETE,user1,2025-04-12 02:11:57,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+611,products,810,DELETE,system,2024-11-07 03:06:14,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+612,products,489,DELETE,admin,2023-08-07 22:34:34,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+613,stock,318,INSERT,user1,2025-10-18 12:35:36,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+614,products,169,INSERT,user2,2023-02-06 18:05:47,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+615,stock,734,INSERT,admin,2023-12-30 03:35:21,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+616,products,47,DELETE,system,2025-08-08 19:09:03,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+617,sales_orders,767,DELETE,user1,2023-06-20 22:40:57,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+618,stock,552,UPDATE,user1,2023-12-08 07:05:48,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+619,sales_orders,956,INSERT,user2,2024-03-26 00:03:17,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+620,sales_orders,477,UPDATE,user2,2023-06-19 06:31:29,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+621,sales_orders,892,DELETE,user1,2023-04-19 18:16:39,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+622,products,509,INSERT,user1,2024-09-29 17:18:15,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+623,sales_orders,629,UPDATE,user2,2024-11-25 23:21:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+624,stock,896,DELETE,system,2023-03-14 00:04:57,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+625,purchase_orders,664,INSERT,user1,2024-06-27 11:26:10,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+626,purchase_orders,53,INSERT,system,2024-06-09 20:40:44,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+627,purchase_orders,35,INSERT,user1,2023-02-21 14:29:55,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+628,sales_orders,7,INSERT,user2,2023-09-04 22:52:02,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+629,products,294,DELETE,system,2023-05-11 09:45:21,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+630,products,831,UPDATE,user1,2025-08-03 22:46:57,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+631,sales_orders,831,UPDATE,user2,2024-01-26 17:27:02,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+632,products,302,UPDATE,user1,2025-10-08 23:45:34,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+633,stock,976,INSERT,user1,2025-10-04 10:31:31,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+634,purchase_orders,916,DELETE,user1,2024-11-17 17:14:24,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+635,stock,866,UPDATE,admin,2024-02-21 16:33:21,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+636,stock,745,DELETE,system,2023-11-24 02:02:23,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+637,sales_orders,38,UPDATE,system,2025-03-05 18:17:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+638,sales_orders,437,UPDATE,admin,2023-04-27 06:27:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+639,products,124,UPDATE,user1,2023-10-23 03:16:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+640,purchase_orders,46,INSERT,admin,2023-06-15 02:29:02,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+641,stock,952,INSERT,admin,2024-05-28 07:38:21,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+642,stock,763,INSERT,user1,2023-03-12 22:51:01,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+643,products,139,INSERT,user2,2024-11-24 18:25:29,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+644,sales_orders,276,UPDATE,user2,2024-05-09 04:12:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+645,sales_orders,220,DELETE,system,2023-07-07 09:01:28,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+646,sales_orders,903,UPDATE,system,2023-02-06 00:38:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+647,sales_orders,148,INSERT,user1,2025-02-15 09:33:48,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+648,stock,654,INSERT,system,2024-06-22 21:11:56,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+649,sales_orders,96,INSERT,user2,2025-02-12 23:37:57,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+650,purchase_orders,679,DELETE,user1,2024-03-28 01:26:39,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+651,products,101,DELETE,admin,2023-10-29 10:19:40,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+652,sales_orders,688,INSERT,admin,2025-01-29 14:47:06,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+653,stock,329,DELETE,admin,2024-04-29 20:16:39,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+654,sales_orders,265,UPDATE,admin,2025-01-16 00:51:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+655,purchase_orders,899,INSERT,user1,2024-05-06 18:14:22,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+656,sales_orders,999,INSERT,user2,2025-04-29 19:38:47,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+657,stock,703,DELETE,system,2024-07-16 12:29:44,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+658,purchase_orders,869,DELETE,admin,2023-10-07 22:08:06,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+659,purchase_orders,899,UPDATE,system,2023-06-19 20:50:24,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+660,products,564,UPDATE,user1,2024-07-12 14:48:27,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+661,products,454,INSERT,user2,2024-04-12 22:21:24,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+662,purchase_orders,383,INSERT,user1,2023-10-13 15:56:06,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+663,products,614,DELETE,user1,2025-05-13 21:43:29,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+664,products,978,DELETE,user1,2023-01-23 07:09:45,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+665,stock,442,INSERT,system,2024-02-17 23:01:50,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+666,sales_orders,309,INSERT,user2,2025-04-15 19:17:06,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+667,sales_orders,713,INSERT,system,2023-05-02 22:17:58,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+668,products,697,UPDATE,user2,2025-10-14 10:10:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+669,stock,232,DELETE,system,2023-05-31 23:57:53,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+670,sales_orders,950,DELETE,user1,2023-03-26 20:58:42,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+671,stock,164,DELETE,user2,2025-05-21 20:38:23,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+672,purchase_orders,684,UPDATE,system,2024-02-02 22:10:47,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+673,purchase_orders,895,UPDATE,user2,2023-08-11 00:54:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+674,sales_orders,613,DELETE,user1,2023-10-12 20:49:09,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+675,purchase_orders,433,UPDATE,user1,2023-12-20 20:55:10,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+676,stock,214,UPDATE,user1,2023-02-08 19:44:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+677,stock,936,INSERT,user1,2025-08-02 21:46:20,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+678,stock,116,UPDATE,admin,2024-07-30 22:49:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+679,products,857,INSERT,user1,2024-09-19 09:26:39,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+680,purchase_orders,123,UPDATE,system,2023-02-18 18:09:43,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+681,purchase_orders,278,INSERT,admin,2023-11-27 08:38:43,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+682,purchase_orders,456,DELETE,system,2024-10-11 17:21:11,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+683,stock,762,UPDATE,system,2024-11-14 08:23:32,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+684,products,180,UPDATE,user2,2023-08-30 12:33:21,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+685,sales_orders,191,DELETE,admin,2024-02-02 06:45:02,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+686,stock,95,UPDATE,user2,2023-05-05 03:46:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+687,purchase_orders,927,UPDATE,user1,2023-08-14 16:07:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+688,stock,808,DELETE,system,2025-03-17 17:31:56,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+689,purchase_orders,943,DELETE,admin,2024-12-21 01:47:20,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+690,sales_orders,622,INSERT,user2,2024-10-05 18:24:57,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+691,products,474,INSERT,user1,2025-08-13 17:13:02,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+692,sales_orders,556,INSERT,system,2025-10-11 07:01:26,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+693,purchase_orders,338,UPDATE,user2,2025-08-24 08:14:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+694,products,686,DELETE,system,2024-03-27 07:23:40,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+695,purchase_orders,981,INSERT,admin,2023-10-28 09:33:50,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+696,sales_orders,991,DELETE,user1,2024-12-09 04:39:27,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+697,purchase_orders,780,INSERT,user1,2025-10-15 15:08:43,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+698,sales_orders,462,UPDATE,system,2023-08-21 01:37:13,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+699,products,96,INSERT,user1,2024-12-07 06:26:07,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+700,sales_orders,861,INSERT,user2,2023-06-17 22:40:57,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+701,stock,587,INSERT,user1,2023-01-19 05:50:25,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+702,sales_orders,297,UPDATE,system,2024-07-27 04:19:35,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+703,stock,714,UPDATE,user2,2025-10-22 22:11:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+704,products,538,UPDATE,user2,2025-08-25 09:05:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+705,purchase_orders,128,DELETE,user2,2025-01-26 03:06:10,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+706,purchase_orders,848,INSERT,admin,2024-10-13 17:44:22,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+707,stock,196,UPDATE,user1,2023-03-21 16:35:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+708,stock,910,DELETE,user2,2025-08-03 06:41:49,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+709,purchase_orders,470,INSERT,system,2025-03-10 13:11:15,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+710,stock,758,UPDATE,admin,2025-05-31 18:34:01,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+711,stock,475,DELETE,admin,2025-07-05 23:47:49,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+712,purchase_orders,969,DELETE,system,2024-04-03 03:07:46,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+713,products,406,INSERT,user2,2024-02-22 20:08:50,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+714,stock,143,INSERT,user2,2025-02-02 08:09:27,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+715,products,699,INSERT,user1,2023-05-23 04:17:41,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+716,stock,679,INSERT,admin,2024-11-16 17:01:50,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+717,sales_orders,570,INSERT,admin,2025-09-29 10:30:28,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+718,stock,911,INSERT,user2,2023-03-22 20:10:35,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+719,stock,212,UPDATE,admin,2025-02-18 20:14:42,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+720,sales_orders,98,DELETE,user1,2024-10-19 05:12:32,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+721,purchase_orders,211,UPDATE,admin,2024-12-26 18:20:41,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+722,products,161,INSERT,admin,2023-01-05 10:57:45,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+723,products,769,UPDATE,user1,2024-01-13 17:56:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+724,products,746,DELETE,user2,2024-10-24 15:16:03,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+725,sales_orders,942,INSERT,admin,2024-12-14 23:56:24,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+726,sales_orders,764,UPDATE,user1,2023-03-17 16:37:47,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+727,purchase_orders,198,DELETE,system,2023-01-11 11:04:44,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+728,sales_orders,715,INSERT,user2,2023-04-11 12:20:46,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+729,products,881,DELETE,system,2023-10-16 04:56:47,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+730,stock,939,INSERT,admin,2025-04-04 15:20:36,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+731,sales_orders,342,DELETE,user2,2025-04-15 18:17:01,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+732,products,886,DELETE,system,2023-05-17 03:41:01,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+733,sales_orders,557,UPDATE,admin,2024-12-29 05:01:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+734,purchase_orders,508,INSERT,user2,2023-10-05 23:58:11,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+735,sales_orders,19,UPDATE,user2,2023-09-21 15:27:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+736,products,651,DELETE,system,2023-08-19 15:55:45,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+737,stock,762,DELETE,admin,2025-03-11 20:37:16,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+738,sales_orders,518,UPDATE,system,2023-03-04 06:27:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+739,products,671,UPDATE,user1,2025-01-31 22:02:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+740,purchase_orders,911,UPDATE,admin,2023-05-12 17:33:16,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+741,purchase_orders,32,UPDATE,admin,2023-08-13 22:39:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+742,sales_orders,100,INSERT,admin,2025-01-15 02:20:19,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+743,sales_orders,885,INSERT,user2,2025-04-08 04:54:10,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+744,purchase_orders,186,DELETE,system,2025-01-28 11:21:54,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+745,products,558,INSERT,system,2024-09-27 12:49:15,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+746,sales_orders,9,DELETE,user2,2024-12-25 15:57:39,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+747,products,417,DELETE,admin,2025-10-12 23:50:49,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+748,products,198,INSERT,user1,2025-03-24 17:51:08,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+749,sales_orders,83,INSERT,user2,2023-08-31 19:40:52,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+750,purchase_orders,453,UPDATE,system,2025-08-17 14:27:17,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+751,purchase_orders,176,INSERT,user1,2025-02-26 14:59:02,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+752,sales_orders,486,INSERT,system,2023-03-26 14:31:32,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+753,stock,976,DELETE,user2,2025-01-12 05:25:44,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+754,stock,473,INSERT,user1,2025-06-03 00:12:33,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+755,products,369,UPDATE,admin,2024-06-26 13:35:40,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+756,purchase_orders,478,INSERT,user2,2023-01-17 02:30:59,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+757,stock,482,UPDATE,admin,2025-01-17 02:29:53,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+758,stock,307,INSERT,user2,2023-08-23 16:50:24,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+759,sales_orders,222,DELETE,user1,2023-01-09 18:04:25,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+760,stock,713,UPDATE,user2,2024-02-26 23:31:58,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+761,stock,434,UPDATE,user2,2024-12-03 00:33:12,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+762,sales_orders,880,DELETE,system,2024-07-10 09:58:55,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+763,sales_orders,584,DELETE,user1,2023-06-09 08:37:01,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+764,purchase_orders,416,DELETE,admin,2024-12-11 06:32:52,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+765,purchase_orders,926,UPDATE,system,2024-12-03 08:55:06,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+766,stock,479,INSERT,user1,2023-07-01 07:15:05,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+767,stock,153,UPDATE,system,2025-05-25 14:42:22,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+768,sales_orders,41,UPDATE,admin,2023-05-28 17:50:32,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+769,purchase_orders,330,UPDATE,user2,2024-07-06 13:04:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+770,products,369,INSERT,user2,2024-12-05 15:48:06,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+771,sales_orders,146,INSERT,user2,2023-01-10 14:35:26,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+772,purchase_orders,458,INSERT,user2,2023-01-31 12:47:43,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+773,purchase_orders,129,DELETE,user1,2023-05-08 15:28:59,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+774,sales_orders,754,UPDATE,system,2023-01-01 01:27:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+775,sales_orders,789,INSERT,admin,2025-04-22 23:25:00,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+776,stock,941,UPDATE,user1,2023-10-09 14:17:37,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+777,sales_orders,128,DELETE,admin,2024-11-15 18:04:06,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+778,stock,269,DELETE,admin,2024-05-25 21:40:37,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+779,stock,233,INSERT,admin,2023-07-16 07:55:12,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+780,purchase_orders,664,DELETE,admin,2023-04-08 04:20:04,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+781,purchase_orders,573,DELETE,system,2025-06-09 02:01:20,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+782,sales_orders,39,INSERT,user1,2024-09-16 02:13:32,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+783,stock,972,UPDATE,user1,2025-04-17 21:00:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+784,products,175,UPDATE,user2,2023-04-17 16:05:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+785,stock,645,INSERT,admin,2025-05-12 17:14:15,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+786,stock,313,INSERT,admin,2024-03-10 00:01:58,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+787,purchase_orders,538,INSERT,admin,2023-08-18 04:56:33,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+788,stock,406,DELETE,user2,2025-04-17 05:24:20,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+789,stock,902,INSERT,system,2024-03-01 17:48:38,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+790,purchase_orders,995,UPDATE,user2,2024-09-23 11:03:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+791,products,511,INSERT,admin,2024-05-31 08:24:05,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+792,purchase_orders,741,UPDATE,user2,2025-06-07 00:42:52,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+793,stock,43,UPDATE,system,2024-11-16 10:22:16,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+794,stock,437,UPDATE,user1,2025-08-12 02:13:17,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+795,purchase_orders,446,DELETE,user2,2024-04-03 23:35:21,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+796,products,951,DELETE,admin,2023-08-29 01:54:12,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+797,purchase_orders,149,DELETE,user1,2024-07-18 08:51:46,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+798,sales_orders,393,DELETE,system,2025-09-22 06:32:42,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+799,products,574,DELETE,user2,2024-01-24 01:40:10,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+800,products,612,DELETE,user1,2025-06-23 22:52:53,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+801,purchase_orders,360,UPDATE,user2,2024-11-03 08:37:34,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+802,sales_orders,635,INSERT,system,2024-09-10 10:06:43,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+803,sales_orders,9,DELETE,user1,2025-02-04 06:44:03,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+804,products,410,UPDATE,user2,2023-01-17 14:05:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+805,sales_orders,600,INSERT,admin,2023-07-19 11:40:16,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+806,stock,884,INSERT,user2,2023-09-02 01:04:21,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+807,stock,266,UPDATE,system,2023-09-06 12:45:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+808,stock,849,INSERT,user2,2025-01-04 07:27:35,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+809,stock,479,UPDATE,admin,2023-04-24 09:11:08,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+810,sales_orders,447,UPDATE,admin,2024-04-05 22:26:50,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+811,products,751,INSERT,system,2023-05-05 17:05:35,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+812,sales_orders,994,DELETE,admin,2023-03-24 18:03:10,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+813,products,372,UPDATE,system,2023-12-07 05:25:14,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+814,sales_orders,277,INSERT,admin,2023-09-10 17:46:59,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+815,purchase_orders,399,UPDATE,user1,2024-09-09 16:33:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+816,stock,625,DELETE,system,2025-02-21 00:14:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+817,purchase_orders,577,UPDATE,system,2025-01-25 10:38:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+818,sales_orders,729,DELETE,user1,2025-01-05 10:59:51,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+819,stock,705,INSERT,user2,2024-02-05 13:47:32,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+820,sales_orders,555,UPDATE,admin,2025-03-22 01:32:27,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+821,products,376,INSERT,user2,2025-01-03 05:22:11,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+822,purchase_orders,976,DELETE,system,2024-12-23 17:44:15,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+823,sales_orders,742,DELETE,user2,2024-09-27 02:30:18,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+824,purchase_orders,222,UPDATE,admin,2025-03-26 00:13:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+825,stock,666,DELETE,user2,2024-07-14 00:19:13,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+826,stock,920,INSERT,system,2024-11-28 00:34:34,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+827,products,288,UPDATE,user1,2024-06-10 20:39:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+828,purchase_orders,297,UPDATE,system,2023-11-13 14:13:23,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+829,stock,962,INSERT,system,2024-02-15 04:10:30,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+830,stock,115,INSERT,system,2023-05-05 11:12:48,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+831,stock,257,UPDATE,system,2024-05-11 11:02:29,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+832,products,791,INSERT,admin,2024-04-10 19:24:43,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+833,sales_orders,629,INSERT,user1,2024-02-10 12:20:04,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+834,purchase_orders,674,UPDATE,user2,2024-03-15 18:46:42,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+835,sales_orders,501,DELETE,system,2025-05-17 17:39:41,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+836,purchase_orders,181,INSERT,system,2024-10-02 18:10:40,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+837,purchase_orders,340,DELETE,user1,2024-05-02 06:06:17,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+838,products,556,INSERT,user2,2023-09-02 17:17:33,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+839,purchase_orders,750,INSERT,user1,2025-07-20 11:01:03,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+840,sales_orders,855,INSERT,admin,2025-01-05 04:58:13,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+841,products,598,INSERT,admin,2023-05-30 19:32:50,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+842,purchase_orders,738,INSERT,system,2024-02-29 12:26:25,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+843,products,669,INSERT,admin,2024-07-29 01:58:57,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+844,products,970,INSERT,user1,2023-08-04 16:33:11,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+845,sales_orders,572,UPDATE,user1,2023-05-06 20:14:25,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+846,products,883,INSERT,user1,2023-12-20 20:32:20,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+847,sales_orders,883,INSERT,system,2025-03-10 15:54:35,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+848,purchase_orders,105,UPDATE,admin,2024-07-24 16:45:16,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+849,stock,900,UPDATE,user1,2023-10-11 02:55:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+850,products,708,DELETE,user1,2023-03-09 13:01:37,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+851,stock,558,UPDATE,user1,2024-04-30 00:15:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+852,purchase_orders,878,INSERT,admin,2024-04-14 16:27:34,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+853,sales_orders,563,DELETE,user2,2025-03-10 05:59:57,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+854,sales_orders,622,INSERT,user2,2025-06-07 20:34:53,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+855,stock,528,INSERT,system,2023-11-27 02:50:58,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+856,purchase_orders,405,INSERT,system,2025-08-15 02:53:47,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+857,stock,670,UPDATE,admin,2024-12-22 10:37:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+858,products,429,INSERT,user1,2024-05-06 07:52:57,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+859,purchase_orders,943,DELETE,system,2023-04-07 12:09:39,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+860,stock,693,INSERT,system,2023-12-29 19:32:02,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+861,stock,247,DELETE,admin,2024-12-03 17:04:28,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+862,products,828,INSERT,admin,2023-10-14 21:20:14,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+863,products,49,INSERT,system,2025-05-07 02:13:04,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+864,products,706,INSERT,user2,2025-08-15 23:45:13,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+865,stock,408,UPDATE,system,2024-06-02 21:51:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+866,products,600,UPDATE,user1,2023-11-27 17:15:07,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+867,stock,585,DELETE,system,2023-12-10 06:07:51,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+868,stock,956,UPDATE,admin,2024-02-10 14:33:20,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+869,products,353,UPDATE,user1,2023-10-04 00:14:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+870,purchase_orders,323,DELETE,user2,2025-04-17 23:39:35,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+871,sales_orders,973,DELETE,user2,2024-10-18 14:49:34,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+872,sales_orders,693,DELETE,system,2025-05-06 10:36:33,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+873,stock,769,UPDATE,user2,2025-07-11 01:15:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+874,sales_orders,970,DELETE,user2,2025-06-25 01:46:18,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+875,products,430,DELETE,user1,2024-12-04 08:18:57,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+876,products,844,UPDATE,user2,2025-07-30 23:39:36,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+877,products,170,DELETE,system,2024-04-22 00:24:21,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+878,sales_orders,210,INSERT,system,2024-06-04 14:38:15,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+879,sales_orders,525,DELETE,user2,2023-03-21 16:15:48,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+880,products,230,INSERT,user1,2024-01-30 16:28:21,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+881,purchase_orders,663,UPDATE,system,2024-04-27 17:40:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+882,purchase_orders,332,DELETE,admin,2023-05-20 19:39:15,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+883,sales_orders,437,INSERT,admin,2024-11-17 12:26:13,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+884,purchase_orders,458,UPDATE,system,2023-06-15 21:17:29,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+885,stock,464,DELETE,admin,2024-08-15 04:06:03,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+886,purchase_orders,163,UPDATE,user2,2025-09-03 00:44:53,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+887,stock,524,UPDATE,user1,2025-04-18 21:39:47,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+888,stock,192,DELETE,system,2023-08-10 21:52:30,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+889,products,577,UPDATE,system,2023-12-07 13:51:57,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+890,stock,63,DELETE,admin,2023-03-31 09:27:55,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+891,stock,68,INSERT,user1,2023-03-31 11:30:13,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+892,sales_orders,450,UPDATE,admin,2024-10-31 19:24:30,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+893,products,112,DELETE,system,2025-06-29 00:02:42,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+894,sales_orders,546,INSERT,system,2025-08-21 07:03:17,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+895,stock,966,DELETE,system,2024-12-21 22:25:53,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+896,stock,406,UPDATE,user1,2024-04-10 06:30:29,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+897,purchase_orders,765,UPDATE,user1,2024-12-12 11:07:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+898,sales_orders,258,INSERT,user2,2023-09-05 00:02:39,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+899,products,833,UPDATE,user1,2023-06-26 05:26:28,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+900,purchase_orders,743,INSERT,admin,2023-11-13 02:10:26,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+901,purchase_orders,764,UPDATE,admin,2024-06-22 16:56:53,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+902,purchase_orders,434,INSERT,user1,2024-08-11 04:54:20,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+903,sales_orders,540,DELETE,user2,2024-11-05 06:53:03,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+904,sales_orders,244,UPDATE,system,2024-12-22 01:44:46,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+905,stock,152,UPDATE,user1,2023-04-01 17:02:38,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+906,sales_orders,770,INSERT,user2,2025-10-13 18:32:29,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+907,products,998,DELETE,system,2025-02-18 20:09:06,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+908,purchase_orders,253,INSERT,system,2023-12-02 17:14:19,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+909,purchase_orders,97,UPDATE,system,2025-03-14 12:37:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+910,stock,146,INSERT,admin,2023-07-12 10:58:46,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+911,purchase_orders,27,INSERT,admin,2024-02-18 21:18:18,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+912,products,378,INSERT,user2,2024-03-18 04:43:03,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+913,sales_orders,911,DELETE,user1,2025-05-20 07:36:50,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+914,purchase_orders,439,DELETE,admin,2023-11-23 13:14:36,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+915,sales_orders,136,UPDATE,admin,2023-06-04 22:49:09,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+916,purchase_orders,350,INSERT,user1,2024-11-09 09:45:00,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+917,purchase_orders,136,DELETE,user1,2023-10-02 06:07:41,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+918,purchase_orders,86,UPDATE,user1,2025-05-14 09:39:10,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+919,products,194,DELETE,user2,2023-01-25 16:46:57,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+920,stock,997,UPDATE,system,2023-06-03 03:08:39,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+921,sales_orders,655,INSERT,user2,2023-07-28 13:17:54,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+922,stock,465,UPDATE,admin,2024-11-30 03:08:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+923,sales_orders,166,DELETE,user2,2023-03-17 02:50:29,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+924,products,95,UPDATE,system,2023-01-13 04:26:59,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+925,stock,541,INSERT,admin,2023-05-14 16:15:06,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+926,purchase_orders,822,DELETE,user1,2023-12-01 08:21:48,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+927,products,407,DELETE,user1,2025-08-04 12:45:36,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+928,purchase_orders,517,UPDATE,user2,2025-09-21 13:32:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+929,sales_orders,889,DELETE,user1,2024-06-06 22:23:52,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+930,purchase_orders,178,INSERT,system,2025-03-24 04:20:17,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+931,products,332,DELETE,user2,2024-05-07 04:23:42,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+932,stock,887,UPDATE,user2,2023-08-30 00:54:02,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+933,sales_orders,134,INSERT,admin,2025-06-12 23:53:55,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+934,purchase_orders,947,UPDATE,admin,2023-07-19 08:38:05,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+935,purchase_orders,468,INSERT,system,2024-10-21 10:50:32,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+936,products,663,UPDATE,system,2023-11-18 17:36:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+937,purchase_orders,284,INSERT,admin,2025-07-03 22:35:32,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+938,stock,308,UPDATE,user1,2023-06-15 20:19:34,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+939,stock,768,UPDATE,system,2024-01-02 06:11:47,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+940,products,188,UPDATE,system,2023-09-20 13:03:27,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+941,products,7,INSERT,admin,2024-11-01 06:22:13,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+942,stock,287,INSERT,user2,2024-01-06 06:23:59,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+943,purchase_orders,285,UPDATE,system,2025-02-12 22:14:47,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+944,sales_orders,548,UPDATE,user2,2023-05-13 12:20:23,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+945,stock,919,UPDATE,system,2024-07-28 16:13:54,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+946,purchase_orders,757,UPDATE,user2,2025-04-27 14:50:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+947,sales_orders,573,DELETE,user1,2025-08-07 17:56:08,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+948,products,980,INSERT,user1,2025-01-21 15:36:22,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+949,products,213,UPDATE,user1,2023-12-07 23:28:15,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+950,purchase_orders,584,INSERT,user1,2024-03-31 03:23:14,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+951,products,375,INSERT,user1,2023-11-25 12:33:01,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+952,purchase_orders,842,UPDATE,user1,2025-05-14 06:59:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+953,products,383,INSERT,admin,2023-04-24 07:09:42,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+954,products,835,INSERT,admin,2023-05-04 17:58:18,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+955,purchase_orders,879,UPDATE,user1,2024-07-16 05:07:31,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+956,purchase_orders,550,INSERT,user2,2024-09-09 06:44:18,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+957,purchase_orders,983,UPDATE,user1,2023-03-09 05:28:42,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+958,sales_orders,201,UPDATE,system,2024-02-20 23:13:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+959,sales_orders,659,INSERT,admin,2024-11-04 18:29:15,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+960,products,929,UPDATE,admin,2025-10-18 17:03:00,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+961,purchase_orders,373,INSERT,admin,2025-08-13 08:04:16,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+962,stock,553,DELETE,admin,2023-10-22 18:30:24,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+963,purchase_orders,424,UPDATE,admin,2023-08-21 15:03:15,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+964,sales_orders,46,INSERT,admin,2025-05-12 13:53:38,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+965,purchase_orders,927,UPDATE,user2,2024-03-29 06:33:58,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+966,products,959,INSERT,system,2025-03-24 01:39:59,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+967,stock,278,DELETE,user1,2025-07-08 09:21:38,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+968,stock,113,DELETE,user2,2023-05-05 04:05:51,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+969,products,102,INSERT,system,2025-03-26 13:15:34,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+970,products,154,INSERT,admin,2023-06-08 02:39:00,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+971,purchase_orders,585,DELETE,system,2025-04-06 00:26:33,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+972,purchase_orders,750,DELETE,admin,2023-04-04 03:06:35,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+973,sales_orders,552,UPDATE,system,2024-04-29 21:11:56,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+974,products,441,INSERT,user2,2024-01-31 02:21:29,,"{""field"": ""new_value""}",Audit trail for INSERT on products
+975,purchase_orders,642,DELETE,user2,2024-01-10 17:14:27,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+976,stock,151,DELETE,user1,2024-10-08 03:53:19,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+977,products,53,UPDATE,user2,2024-08-05 03:45:11,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+978,stock,77,DELETE,user1,2024-05-26 20:36:31,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+979,stock,629,DELETE,system,2025-04-29 05:59:27,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+980,purchase_orders,401,DELETE,user1,2023-08-04 19:41:16,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+981,purchase_orders,507,DELETE,user2,2024-04-26 04:04:57,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+982,stock,40,UPDATE,user1,2023-08-18 12:55:24,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+983,products,820,UPDATE,user2,2023-12-16 12:44:30,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on products
+984,purchase_orders,358,UPDATE,user1,2023-09-03 06:44:55,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on purchase_orders
+985,stock,264,DELETE,admin,2024-09-21 11:02:16,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+986,sales_orders,324,DELETE,user2,2023-08-06 14:04:09,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+987,products,270,DELETE,admin,2025-07-05 18:47:25,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+988,products,184,DELETE,user1,2024-10-11 18:02:27,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+989,sales_orders,252,UPDATE,user2,2023-04-19 10:29:30,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+990,stock,460,UPDATE,admin,2025-06-06 08:13:51,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on stock
+991,purchase_orders,278,INSERT,system,2024-08-25 08:54:12,,"{""field"": ""new_value""}",Audit trail for INSERT on purchase_orders
+992,purchase_orders,298,DELETE,user1,2023-06-11 22:16:02,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+993,sales_orders,207,UPDATE,admin,2025-02-19 10:19:33,"{""field"": ""old_value""}","{""field"": ""new_value""}",Audit trail for UPDATE on sales_orders
+994,sales_orders,489,DELETE,system,2024-10-21 23:03:40,"{""field"": ""old_value""}",,Audit trail for DELETE on sales_orders
+995,stock,305,DELETE,system,2023-01-28 21:59:35,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
+996,sales_orders,600,INSERT,system,2023-01-28 07:56:53,,"{""field"": ""new_value""}",Audit trail for INSERT on sales_orders
+997,purchase_orders,73,DELETE,admin,2023-08-19 06:01:41,"{""field"": ""old_value""}",,Audit trail for DELETE on purchase_orders
+998,stock,99,INSERT,user1,2023-11-16 16:30:22,,"{""field"": ""new_value""}",Audit trail for INSERT on stock
+999,products,592,DELETE,user2,2025-03-16 00:47:49,"{""field"": ""old_value""}",,Audit trail for DELETE on products
+1000,stock,795,DELETE,admin,2025-08-29 23:06:16,"{""field"": ""old_value""}",,Audit trail for DELETE on stock
